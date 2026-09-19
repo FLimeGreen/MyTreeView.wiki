@@ -22,8 +22,10 @@ cd out
 ./installer.sh
 ```
 
-Ether open a new terminal or reload it with:
+You can either open a new terminal or reload it with the following command:
 ```bash
 source ~/.bashrc    # für bash
 source ~/.zshrc     # für zsh
 ```
+
+Now you can run `mytree` to start the Program.
