@@ -1,21 +1,23 @@
 # Instakkation Guide
 
 Clone git repo.
-`bash
+```bash
 git clone https://github.com/FLimeGreen/MyTreeView.git
-`
-`bash 
-cd ./MytreeView
-`
-`bash
+cd ./MyTreeView
 chmod +x ./build.sh ./build_installer.sh ./build_mytree.sh
-`
+```
 
 Build software and Installer.
-`./build.sh`
+
+```bash
+./build.sh
+```
 
 You will find the compiled Software in out.
 
 To install:
-`cd out`
-`./installer.sh`
+
+```bash
+cd out
+./installer.sh
+```
