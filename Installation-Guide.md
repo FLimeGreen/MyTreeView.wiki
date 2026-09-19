@@ -13,7 +13,7 @@ Build software and Installer.
 ./build.sh
 ```
 
-You will find the compiled Software in out.
+You will find the compiled Software in /MyTreeView/out.
 
 To install:
 
