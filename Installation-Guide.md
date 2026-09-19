@@ -1,4 +1,4 @@
-# Instakkation Guide
+# Installation Guide
 
 Clone git repo.
 ```bash
