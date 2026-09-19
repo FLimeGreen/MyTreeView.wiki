@@ -21,3 +21,9 @@ To install:
 cd out
 ./installer.sh
 ```
+
+Ether open a new terminal or reload it with:
+```bash
+source ~/.bashrc    # für bash
+source ~/.zshrc     # für zsh
+```
